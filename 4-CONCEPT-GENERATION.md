@@ -11,7 +11,10 @@
 |  |            |fan on|
 |04|security/theft detection system|detect the entry of unknown user|
 |  |   |gives notification|
-|05|waterfall detection|sense waterfall|
+|05|garage door|sense motion|
+|  | |opens door|
+|  | |gives notification|
+|06|Camera security|sense user|
 |  | |gives notification|
 
 ## 4.2 Function tree
