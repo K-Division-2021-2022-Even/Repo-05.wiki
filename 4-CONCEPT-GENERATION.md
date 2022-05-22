@@ -58,6 +58,16 @@
 |07|Garage door opening|![image](https://user-images.githubusercontent.com/105001768/168865410-3a1f1060-b9d4-4f76-9e0a-5a89ea2b09ba.png)Motion sensor|![image](https://user-images.githubusercontent.com/105001768/169348237-9031e41d-faba-4835-99aa-251f3be03e24.png)IR sensor|![image](https://user-images.githubusercontent.com/105001768/168869746-3dbb17fb-81e2-4a96-a76a-927f10c00443.png)Ultrasonic detector|![image](https://user-images.githubusercontent.com/105001768/169348692-800597b7-5adf-4445-b319-ecc59ab784fb.png)MIcrowave sensor|
 
 
+## Generated concepts
+### Design 1
+### Design 2
+
+### Design 3
+
+### Design 4
+
+
+
 
 
 
