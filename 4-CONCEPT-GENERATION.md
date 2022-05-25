@@ -2,20 +2,20 @@
 ## 4.1 Establishing functions
 |sr.no|Functions from user perspective|functions from designer|
 |-----|-------------------------------|-----------------------|
-|01|Automatic door opening|enter pin|
-|  |                      |check pin|
-|  |                      |door open|
+|01|Automatic door opening|Scan the card|
+|  |                      |Verify card|
+|  |                      |opens the door|
 |02|automatic light turn on|sense human interference|
-|  |            |light on|
+|  |            |light turns  on|
 |03|automatic fan turn on|sense human interference|
-|  |            |fan on|
-|04|security/theft detection system|detect the entry of unknown user|
+|  |            |fan turns on|
+|04|theft detection system|detect the entry of unknown user|
 |  |   |gives notification|
-|05|garage door|sense motion|
+|05|garage door|sense vehicle|
 |  | |opens door|
-|  | |gives notification|
-|06|Camera security|sense user|
-|  | |gives notification|
+|06|Camera security|sense human interference|
+|  | |sets the camera angle|
+|  | |start recording|
 
 ## 4.2 Function tree
  
@@ -51,7 +51,7 @@
 
 
 ## 4.3 Marphological tree
-|sr.no|functions/subfunctions|mean1|mean2|mena3|mean4|
+|sr.no|functions/subfunctions|mean1|mean2|mean3|mean4|
 |-----|----------------------|-----|-----|-----|-----|
 |01|Locking mechanasim|![image](https://user-images.githubusercontent.com/105001768/168865925-3cf97049-a68e-4093-8cbb-f349b017d2eb.png)Remote control|![image](https://user-images.githubusercontent.com/105001768/168863241-770ce659-588e-4216-9027-b72ca93f644b.png)Finger print |![image](https://user-images.githubusercontent.com/105001768/168863662-a15eaf9d-05be-4568-9b68-106f894009bd.png)key pin|![image](https://user-images.githubusercontent.com/105001768/170221165-43b1f2e0-d068-4eea-b37b-3d7aafa60e9f.png) RFID Tag|
 |02|automatic light on|![image](https://user-images.githubusercontent.com/105001768/168867602-3d3c41ed-9013-4907-ac81-074c4124f2c5.png) PIR sensor|![image](https://user-images.githubusercontent.com/105001768/168865410-3a1f1060-b9d4-4f76-9e0a-5a89ea2b09ba.png)Motion sensor|![image](https://user-images.githubusercontent.com/105001768/168865925-3cf97049-a68e-4093-8cbb-f349b017d2eb.png)Remote control|![image](https://user-images.githubusercontent.com/105006056/170088523-41cec6e4-7514-4e85-bb03-6602525f29bf.png) switches|
