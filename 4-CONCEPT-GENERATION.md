@@ -64,9 +64,18 @@
 
 ## Generated concepts
 ### Design 1
+
+
 ### Design 2
 
+![20220525_123325](https://user-images.githubusercontent.com/105001768/170202266-beb9b008-4fa3-4506-b4ed-020a4c76a285.jpg)
+
+
 ### Design 3
+![20220525_124735](https://user-images.githubusercontent.com/105001768/170203934-ebae9e2b-32df-4b11-aee4-5ba8f1f0c970.jpg)
+
+
+   
 
 ### Design 4
 
