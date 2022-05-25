@@ -18,8 +18,9 @@
 |  | |gives notification|
 
 ## 4.2 Function tree
+ 
+![Screenshot (2)](https://user-images.githubusercontent.com/105001768/170184869-9d804704-7925-4166-a9fd-84a82aea6d5b.png)
 
-[Function tree](https://drive.google.com/file/d/1dQbV5i3ZCEAKRy6CA-7l0YzTMB12q3mL/view?usp=sharing)
 
 
 
