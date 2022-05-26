@@ -71,7 +71,7 @@
 
 ### Design 2
 
-![20220525_123325](https://user-images.githubusercontent.com/105001768/170202266-beb9b008-4fa3-4506-b4ed-020a4c76a285.jpg)
+![20220526_222524](https://user-images.githubusercontent.com/105001768/170538872-57c448ea-efb4-4b80-83c7-1d90a3d84089.jpg)
 
 
 ### Design 3
