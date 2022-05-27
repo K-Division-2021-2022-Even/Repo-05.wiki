@@ -11,7 +11,7 @@
 |  |            |Fan turns on|
 |04|Theft detection system| Detect the entry of unknown user|
 |  |   |Gives notification|
-|05|garage door| Sense vehicle|
+|05|Garage door| Sense vehicle|
 |  | |Opens door|
 |06|Camera security| Sense human interference|
 |  | |Sets the camera angle|
