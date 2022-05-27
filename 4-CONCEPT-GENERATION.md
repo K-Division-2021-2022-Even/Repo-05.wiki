@@ -76,7 +76,9 @@
 
 
 ### Design 3
-![20220525_124735](https://user-images.githubusercontent.com/105001768/170203934-ebae9e2b-32df-4b11-aee4-5ba8f1f0c970.jpg)
+![home automation](https://user-images.githubusercontent.com/105006056/170612423-848895b0-0094-47f8-85e4-c543209ec8aa.jpg)
+
+
 
 
    
