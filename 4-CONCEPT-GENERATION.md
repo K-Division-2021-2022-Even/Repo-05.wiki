@@ -65,19 +65,19 @@
 
 ## Generated concepts
 ### Design 1
-![20220525_133315](https://user-images.githubusercontent.com/105001768/170217920-597d805f-0a2e-43aa-9f05-3ae15b49d304.jpg)
-![20220525_133329](https://user-images.githubusercontent.com/105001768/170217982-3db4d4a9-2988-462a-8d87-ae972e3c82fc.jpg)
+![IMG_E0773](https://user-images.githubusercontent.com/105001768/170626787-45f18279-0953-40c9-b4d4-23429267a752.JPG)
+![IMG_E0774](https://user-images.githubusercontent.com/105001768/170626821-5f044ca4-4664-4d91-bb92-f2095996a433.JPG)
 
 
 
 ### Design 2
 
-![IMG_20220527_084908098_DOC](https://user-images.githubusercontent.com/105001768/170622850-49ed158f-4962-46ca-8e25-c26342ffc6a5.jpg)
+![IMG_E0776](https://user-images.githubusercontent.com/105001768/170627044-d66b46fb-600d-4208-9408-64a5531a59a8.JPG)
 
 
 
 ### Design 3
-![home automation](https://user-images.githubusercontent.com/105006056/170612423-848895b0-0094-47f8-85e4-c543209ec8aa.jpg)
+![IMG_E0775](https://user-images.githubusercontent.com/105001768/170627063-18b6421d-92ef-456d-a3d0-f1fe7f92fcbb.JPG)
 
 
 
@@ -85,7 +85,7 @@
    
 
 ### Design 4
-![IMG_20220526_223821549](https://user-images.githubusercontent.com/105001768/170542003-088b230b-56c8-4139-a3ef-727e749aea39.jpg)
+![IMG_E0777](https://user-images.githubusercontent.com/105001768/170627075-97fb5914-5020-43d6-9882-a78f873d7a65.JPG)
 
 
 
