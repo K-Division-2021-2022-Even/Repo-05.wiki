@@ -85,10 +85,13 @@
    
 
 ### Design 4
-![IMG_E0777](https://user-images.githubusercontent.com/105001768/170627075-97fb5914-5020-43d6-9882-a78f873d7a65.JPG)
+
+![IMG_20220601_003608257](https://user-images.githubusercontent.com/105306922/171266297-2ace19d6-fa37-4f2c-ac9b-6dd149b9be34.jpg)
 
 
 
+
+![IMG_20220601_001824277](https://user-images.githubusercontent.com/105306922/171264095-c6d8fd45-4e5f-406d-984e-082122b9c70e.jpg)
 
 
 
