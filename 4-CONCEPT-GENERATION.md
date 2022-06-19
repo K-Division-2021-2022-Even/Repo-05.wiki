@@ -21,35 +21,6 @@
  
 ![Screenshot (2)](https://user-images.githubusercontent.com/105001768/170184869-9d804704-7925-4166-a9fd-84a82aea6d5b.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## 4.3 Marphological tree
 |Sr.no| Functions/Subfunctions|Mean1|Mean2|Mean3|Mean4|
 |-----|----------------------|-----|-----|-----|-----|
@@ -71,26 +42,11 @@
 
 
 ### Design 2
-
 ![IMG_E0776](https://user-images.githubusercontent.com/105001768/170627044-d66b46fb-600d-4208-9408-64a5531a59a8.JPG)
-
-
-
 ### Design 3
 ![IMG_E0775](https://user-images.githubusercontent.com/105001768/170627063-18b6421d-92ef-456d-a3d0-f1fe7f92fcbb.JPG)
-
-
-
-
-   
-
 ### Design 4
-
 ![IMG_20220601_003608257](https://user-images.githubusercontent.com/105306922/171266297-2ace19d6-fa37-4f2c-ac9b-6dd149b9be34.jpg)
-
-
-
-
 ![IMG_20220601_001824277](https://user-images.githubusercontent.com/105306922/171264095-c6d8fd45-4e5f-406d-984e-082122b9c70e.jpg)
 
 
