@@ -21,7 +21,7 @@
  
 ![Screenshot (2)](https://user-images.githubusercontent.com/105001768/170184869-9d804704-7925-4166-a9fd-84a82aea6d5b.png)
 
-## 4.3 Marphological tree
+## 4.3 Morphological tree
 |Sr.no| Functions/Subfunctions|Mean1|Mean2|Mean3|Mean4|
 |-----|----------------------|-----|-----|-----|-----|
 |01|Locking mechanasim|![image](https://user-images.githubusercontent.com/105001768/168865925-3cf97049-a68e-4093-8cbb-f349b017d2eb.png)Remote control|![image](https://user-images.githubusercontent.com/105001768/168863241-770ce659-588e-4216-9027-b72ca93f644b.png)Finger print |![image](https://user-images.githubusercontent.com/105001768/168863662-a15eaf9d-05be-4568-9b68-106f894009bd.png)<br>Password protected|![image](https://user-images.githubusercontent.com/105001768/170221165-43b1f2e0-d068-4eea-b37b-3d7aafa60e9f.png) RFID Tag|
