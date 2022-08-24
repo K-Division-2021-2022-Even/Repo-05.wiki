@@ -35,9 +35,6 @@
 ### Design 1
 ![IMG_E0773](https://user-images.githubusercontent.com/105001768/170626787-45f18279-0953-40c9-b4d4-23429267a752.JPG)
 ![IMG_E0774](https://user-images.githubusercontent.com/105001768/170626821-5f044ca4-4664-4d91-bb92-f2095996a433.JPG)
-
-
-
 ### Design 2
 ![IMG_E0776](https://user-images.githubusercontent.com/105001768/170627044-d66b46fb-600d-4208-9408-64a5531a59a8.JPG)
 ### Design 3
