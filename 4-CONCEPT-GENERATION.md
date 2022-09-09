@@ -2,22 +2,23 @@
 ## 4.1 Establishing functions
 |sr.no| Functions from user perspective| Functions from designer|
 |-----|-------------------------------|-----------------------|
-|01|Automatic door opening| Scan the card|
+|01|Automated entry| Scan the card|
 |  |                      |Verify card|
 |  |                      |Opens the door|
 |02|Automatic light turn on| Turn on light through bluetooth|
 |  |            |Light turns  on|
 |03|Theft detection| Detect the entry of unknown user|
 |  |   |Gives notification|
-|04|Garage door| Sense vehicle|
+|04|Operation of garage| Sense vehicle|
 |  | |Opens door|
-|05|Camera security| Sense human interference|
+|05|Detecting human| Sense human interference|
 |  | |Sets the camera angle|
 |  | |Start recording|
 
 ## 4.2 Function tree
  
-![Screenshot (2)](https://user-images.githubusercontent.com/105001768/170184869-9d804704-7925-4166-a9fd-84a82aea6d5b.png)
+![image](https://user-images.githubusercontent.com/105001768/189306675-d59ad304-a7a5-49ac-9c5c-4e814c9827ac.png)
+
 
 ## 4.3 Morphological tree
 |Sr.no| Functions/Subfunctions|Mean1|Mean2|Mean3|Mean4|
